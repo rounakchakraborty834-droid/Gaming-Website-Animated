@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaming Website</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/thumbnail.png" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Boxicons for social icons -->
+  <link
+    href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <div class="container">
+    <!-- ============ HEADER ============ -->
+    <header class="header">
+      <div class="head-left">
+        <img src="img/logo.png" alt="Logo" class="logo" />
+        <button class="head-btn">Products</button>
+      </div>
+
+      <div class="head-right">
+        <p><a href="#hero">Home</a></p>
+        <p><a href="#about">About</a></p>
+        <p><a href="#info">Worlds</a></p>
+        <p><a href="#contact">Join</a></p>
+        <p><a href="#footer">Social</a></p>
+      </div>
+    </header>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section id="hero" class="hero-section auto-blur">
+      <div class="hero-vid">
+        <video
+          class="hero-video"
+          autoplay
+          loop
+          muted
+          playsinline
+        >
+          <source src="videos/hero-1.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <div class="hero-info">
+        <h1>REDEFINE</h1>
+        <p>
+          Step into a universe where every decision shapes a shared adventure.
+          Squad up, explore radiant worlds, and rewrite the rules of gaming.
+        </p>
+        <button class="hero-btn">
+          <img src="img/play.svg" alt="Play" class="btn-icon" />
+          Watch trailer
+        </button>
+      </div>
+
+      <h1 class="gaming-text">GAMING</h1>
+
+      <button class="next-btn">Next</button>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section id="about" class="about-section">
+      <p class="about-tag">WELCOME TO ZENTRY</p>
+
+      <!-- wrapped in auto-blur like transcript -->
+      <div class="auto-blur">
+        <h1 class="about-title">
+          DISCOVER THE WORLD'S LARGEST SHARED ADVENTURE
+        </h1>
+      </div>
+
+      <!-- stones above image-box -->
+      <img src="img/stones.png" alt="Stones" class="stones-img" />
+
+      <div class="image-box auto-take-full">
+        <img src="img/about.webp" alt="About world" />
+      </div>
+
+      <h4 class="about-heading">
+        One universe. Infinite radiant stories woven together.
+      </h4>
+      <h5 class="about-subtext">
+        Zentry connects games, communities, and experiences into a single living
+        world. Your actions echo across realms, shaping the adventure for
+        everyone else.
+      </h5>
+    </section>
+
+    <!-- ============ INFO SECTION ============ -->
+    <section id="info" class="info-section">
+      <h3>Worlds within the Zentry universe</h3>
+      <p>
+        Explore radiant experiences, each a unique gateway into the shared
+        adventure — from competitive arenas to chill explorations.
+      </p>
+
+      <div class="info-cards">
+        <!-- CARD 1 -->
+        <div class="info-card auto-display">
+          <h1 class="card-title">Radiant</h1>
+          <p class="card-text">
+            A fast-paced competitive arena where squads fight over living
+            artifacts known as Cores. Every match shifts the global story.
+          </p>
+          <video
+            class="card-video"
+            autoplay
+            loop
+            muted
+            playsinline
+          >
+            <source src="videos/feature-1.mp4" type="video/mp4" />
+          </video>
+          <button class="card-btn">Coming soon</button>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="info-card auto-display">
+          <h1 class="card-title">Odyssey</h1>
+          <p class="card-text">
+            A co-op adventure across floating ruins and forgotten skylines.
+            Traverse, solve, and uncover secrets with your crew.
+          </p>
+          <video
+            class="card-video"
+            autoplay
+            loop
+            muted
+            playsinline
+          >
+            <source src="videos/feature-2.mp4" type="video/mp4" />
+          </video>
+          <button class="card-btn">Coming soon</button>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="info-card auto-display">
+          <h1 class="card-title">Echoes</h1>
+          <p class="card-text">
+            Story-driven missions where past choices rewrite present events.
+            Every replay reveals a new layer.
+          </p>
+          <video
+            class="card-video"
+            autoplay
+            loop
+            muted
+            playsinline
+          >
+            <source src="videos/feature-3.mp4" type="video/mp4" />
+          </video>
+          <button class="card-btn">Coming soon</button>
+        </div>
+
+        <!-- CARD 4 (video only) -->
+        <div class="info-card auto-display">
+          <video
+            class="card-video"
+            autoplay
+            loop
+            muted
+            playsinline
+          >
+            <source src="videos/feature-4.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <!-- CARD 5 (video only) -->
+        <div class="info-card auto-display">
+          <video
+            class="card-video"
+            autoplay
+            loop
+            muted
+            playsinline
+          >
+            <source src="videos/feature-5.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <!-- CARD 6 (more coming soon) -->
+        <div class="info-card auto-display">
+          <h1 class="card-title">More coming soon</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section id="contact" class="contact-section">
+      <!-- 3 contact images -->
+      <img
+        src="img/contact-1.webp"
+        alt="Contact visual 1"
+        class="contact-img contact-img-1"
+      />
+      <img
+        src="img/contact-2.webp"
+        alt="Contact visual 2"
+        class="contact-img contact-img-2"
+      />
+      <img
+        src="img/swordman.webp"
+        alt="Contact visual 3"
+        class="contact-img contact-img-3"
+      />
+
+      <p class="contact-tag">JOIN ZENTRY</p>
+
+      <div class="auto-blur">
+        <h1 class="contact-title">
+          Let’s build the new era of gaming together
+        </h1>
+      </div>
+
+      <button class="contact-btn">Contact us</button>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <section id="footer" class="footer">
+      <p class="footer-text">© 2025 Zentry. All rights reserved.</p>
+
+      <ul class="footer-socials">
+        <li><a href="#"><i class="bx bxl-youtube"></i></a></li>
+        <li><a href="#"><i class="bx bxl-discord"></i></a></li>
+        <li><a href="#"><i class="bx bxl-twitter"></i></a></li>
+        <li><a href="#"><i class="bx bxl-instagram"></i></a></li>
+        <li><a href="#"><i class="bx bxl-twitch"></i></a></li>
+      </ul>
+
+      <p class="footer-privacy">Privacy Policy</p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
